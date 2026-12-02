@@ -32,11 +32,34 @@ signal-loss / fastest-route lines.
 - C2 beats C5 (margin 1): "before you hurt us both" menace edges "Or for you".
 - Final: C6 beats C2 (margin 2).
 
-## Winner: C6 (25/25) vs runner-up C2 (24/25)
+## Revision round (2026-12-02, Ernie second opinion: REVISE)
 
-> I just watched you drive past the same petrol station for the third time. I'm done. Walk.
+Ernie critique of C6: the laugh is wry rather than a sharp surprise; "I'm done" is a
+soft, near-stock surrender phrase; the ~60-char preamble before the payoff is long for a
+winner-take-all with a fewer-bytes tie-break; "Walk." leans on walking directions being a
+normal GPS feature. Fix: tighten so the turn hits earlier, swap the surrender clause for
+something colder or more distinctly device-flavoured.
 
-Why it wins: three beats, not one — surveillance setup ("I just watched you… third time"),
-the give-up ("I'm done."), then the one-word abandonment kicker ("Walk."). The device blames
-the driver with a specific, visual failure, stays flat and passive-aggressive throughout, and
-the kicker is a small betrayal: the GPS doesn't just quit, it strands you on foot. 89 chars / 89 bytes.
+Five tightened variants, head-to-head panel vs C6 on the judge's 5 criteria in order
+(same brief; C6 re-scored under the critique lens — its first-build 25/25 was generous):
+
+| # | Line | Chars | Panel /25 |
+|---|------|-------|-----------|
+| V1 | Third time past the same petrol station. I'm powering down now. Walk. | 68 | 23 |
+| V2 | Same petrol station, third time. I'm going dark. Walk. | 54 | 23 |
+| V3 | I watched you pass the same petrol station again. My services end here. Good luck. | 80 | 23 |
+| V4 | That's the third time past that petrol station. I'm logging off. Walk. | 72 | 23 |
+| V5 | Same petrol station. Third time. I'm uninstalling myself. Walk. | 63 | 25 |
+| C6 (current) | I just watched you drive past the same petrol station for the third time. I'm done. Walk. | 89 | 21 |
+
+Per-criterion: C6 = 5/4/4/4/4 (soft "I'm done" costs C2+C3+C5, long preamble costs C4).
+V5 = 5/5/5/5/5: "uninstalling myself" is a sharp self-destructive device confession
+(two beats with the "Walk." kicker), unmistakably device-flavoured, turn hits at ~30 chars,
+fresh wording, and 26 bytes shorter than C6 (tie-break advantage). V1–V4 beat C6 by only
+2 points each — below the clear-win threshold (margin >= 3) — so they were not taken.
+
+## Winner (revised): V5 (25/25) vs C6 (21/25) — margin 4, REPLACE
+
+> Same petrol station. Third time. I'm uninstalling myself. Walk.
+
+63 chars / 63 bytes. Replaces C6 as the standing line.

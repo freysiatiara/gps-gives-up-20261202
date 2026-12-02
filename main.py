@@ -1,6 +1,6 @@
 import os
 
-LINE = "I just watched you drive past the same petrol station for the third time. I'm done. Walk."
+LINE = "Same petrol station. Third time. I'm uninstalling myself. Walk."
 
 def main():
     path = "/output/entry.txt"
